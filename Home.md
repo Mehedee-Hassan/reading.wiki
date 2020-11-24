@@ -7,4 +7,3 @@
 ## NN
 
 https://medium.com/me/list/queue
-https://medium.com/m/callback/email?token=2f38fd5c4771&operation=login&state=medium
