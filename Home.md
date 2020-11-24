@@ -1,2 +1,8 @@
-Welcome to the reading wiki!
-https://medium.com/towards-artificial-intelligence/branches-in-artificial-intelligence-to-transform-your-business-f08103a91ab2
+## GENERAL
+1. https://medium.com/towards-artificial-intelligence/branches-in-artificial-intelligence-to-transform-your-business-f08103a91ab2
+2. https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a
+
+## ML
+## MATH
+## NN
+
