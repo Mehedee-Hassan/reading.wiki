@@ -3,6 +3,8 @@
 2. https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a
 
 ## ML
+1.https://link.medium.com/DMFXKKv8Zcb
+
 ## MATH
 ## NN
 
