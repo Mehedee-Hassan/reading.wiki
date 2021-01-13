@@ -3,7 +3,7 @@
 2. https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a
 
 ## ML
-1.https://link.medium.com/DMFXKKv8Zcb
+1.https://towardsdatascience.com/when-and-why-tree-based-models-often-outperform-neural-networks-ceba9ecd0fd8?_branch_match_id=877790188198916426&gi=4a7df115b234
 
 ## MATH
 ## NN
